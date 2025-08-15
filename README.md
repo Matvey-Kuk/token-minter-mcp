@@ -8,6 +8,8 @@ An MCP server providing tools for AI agents to mint ERC-20 tokens, supporting 21
 ![Node.js](https://img.shields.io/badge/Node.js-18.x-green.svg)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/token-minter-mcp)](https://archestra.ai/mcp-catalog/kukapay__token-minter-mcp)
+
 ## Features
 
 - Deploy new ERC-20 tokens with customizable parameters.
